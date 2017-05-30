@@ -1,1 +1,1 @@
-# Getting started
+1. ## Clone it
