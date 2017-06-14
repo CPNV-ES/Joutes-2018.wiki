@@ -23,11 +23,12 @@ php -r "unlink('composer-setup.php');"
 
 First of all you need to clone the project on your local machine. You can either download the zip or use the git commands.
 
+_All the following commands must be exectued in the project folder_
+
 ```
 $ git clone https://github.com/CPNV-ES/Joutes.git
 ```
 
-_All the following commands must be exectued in the project folder_
 
 Now you need to install all the dependencies of the project.
 
