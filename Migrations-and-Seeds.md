@@ -20,4 +20,4 @@ We only use SQL files for the seeds because it was more simple with our project.
 
 # Important
 
-In the seeders php files, to run our an SQL file we run an execution of the mysql prompt. We use this because in some SQL file, there are severals SQL procedures delimited my a DELIMITER tag and this tag work only with MYSQL client. So, **you have to have MSQL on your system PATH.**
+In the seeders php files, to run our an SQL file we run an execution of the mysql prompt. We used this because in some SQL file, there are severals SQL procedures delimited by a DELIMITER tag and this tag works only with MYSQL client. So, **you have to have MSQL on your system PATH.**
