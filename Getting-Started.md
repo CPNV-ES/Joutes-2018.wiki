@@ -70,11 +70,7 @@ Once the DB created and configured, you'll need to run the migrations so the dif
 $ php artisan migrate
 ```
 
-To help anyone start working with the porject, we've set up some seeders to populate the database with testing data.
-
-```
-$ php artisan db:seed
-```
+For more details concerning our migrations and to know how you can seed the DB, go to this [chapter](https://github.com/CPNV-ES/Joutes/wiki/Migrations-and-Seeds).
 
 So there, now you're up and running and you can start messing arround with the project.
 
