@@ -11,7 +11,7 @@ So we could work in exactly the same environment, we've decided to use laravels 
 
 If you wish to use it, which we highly recommend you do, you can follow the official documentation [here](https://laravel.com/docs/5.3/homestead). (quick tip: you'll need to generate an rsa key so homestead will work. Follow the solution [here](https://laravel.io/forum/06-04-2014-problem-launching-vagrant-on-homestead).
 
-If don't want to use homestead, here are the software it includes: * 
+If don't want to use homestead, here are the software it includes: 
 * Ubuntu 16.04
 * Git
 * PHP 7.1
