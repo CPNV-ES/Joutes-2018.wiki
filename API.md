@@ -1,5 +1,3 @@
-# Swager.io
+<table><tr><td>Path</td><td>Method</td><td>Summary</td></tr><tr><td>/events</td><td>GET</td><td>All events</td></tr><tr><td>/events/{event_id}/participants</td><td>GET</td><td>Get all the participants of an event</td></tr><tr><td>/events/{event_id}/participants/{participant_id}</td><td>GET</td><td>Get a participant of an event</td></tr><tr><td>/events/{event_id}/team/{team_id}</td><td>GET</td><td>Team of an event</td></tr><tr><td>/events/{event_id}/teams</td><td>GET</td><td>Get the teams participating to an event</td></tr><tr><td>/events/{event_id}/tournament/{tournament_id}</td><td>GET</td><td>Get a tournament</td></tr><tr><td>/events/{event_id}/tournament/{tournament_id}/{group_match_id}</td><td>GET</td><td>Get a pool</td></tr><tr><td>/events/{event_id}/tournaments</td><td>GET</td><td>Get the tournaments of an event</td></tr></table>
 
-A YAML file exists in the racine of the git (api.yaml). It contain the different routes who should be use by the mobile application. They aren't completly implements in the projets.
-
-Paste the content of the api.yaml file in [swager.io](http://editor.swagger.io/) to see the routes and the JSON who should be return.
+For further detail you can, paste the content of [this file](#) in [here](http://editor.swagger.io/#!/)
