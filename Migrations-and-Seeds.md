@@ -1,25 +1,22 @@
 # Migrations
 
-We use laravel migrations to create our DB. All migrations files (one per table) are in the database/migrations folder. 
+To create our database, we use laravels migrations. All of the migration files can be found in the `database/migrations` folder.
 
-- To create all the tables you have to run this command : `php artisan migrate`
+- to generate the tables run : `$ php artisan migrate`
+- to rollback run : `$ php artisan migrate:rollback`
 
-- To rollback all the tables : `php artisan migrate:rollback`
 
 # Seeds
+All of our seed are done using laravels seeding system. You can find all of our seeds in `database/seeds`. Our database structure beeing quite complex, we've judged it simpler to use sql files as seeds, you can find all of the sql files in `database/sqlFiles`.
 
-We use laravel seeds with custom SQL files to populate the DB. All the seeds are in the database/seeds folder. The DatabaseSeeder.php file define all the seeders file he have to execute when we run the command : `php artisan db:seed`.
+_We use laravel seeds with custom SQL files to populate the DB. All the seeds are in the database/seeds folder. The DatabaseSeeder.php file define all the seeders file he have to execute when we run the command : `php artisan db:seed`._
 
-We have BadmintonTournamentSeeder.php which will create a complete tournament with contenders, games, etc. An other tournament generator file is called FootTournamentSeeder.php, this is only a foot tournament structure with some teams and participants. With this seed, you have to run one of the other seeders which begin with "FakeResultUntil...". Theses files are used to create all the games, and the time in the name (e.g 1100 for 11:00), is the time until we have fill the game score. After this time, all the games don't have any score.
+For each of our sql files, we have a Seeder file. The first one `BadmintonTournamentSeeder.php` will create a complete tournament (contenders, games, etc..). We then have `FootTournamentSeeder.php`, which is a skeleton for a football tournament. You need to execute one of the `FakeResultUntil....php` to have data in the tournament, theses files will set games until a certain time with scores.
 
-To run a specific seeder file you can run this command : `php artisan db:seed --class=name_of_file` e.g : `php artisan db:seed --class=FakeResultUntil1440Seeder.php`
-
-# SQL Files
-
-We only use SQL files for the seeds because it was more simple with our project. So all these files are in the database/sqlFiles folder. All of each is used in the seeder php file (previous point called "Seeds").
+To run a specific seeder file you can run : `$ php artisan db:seed --class=name_of_file` e.g : `$ php artisan db:seed --class=FakeResultUntil1440Seeder.php`
 
 # Important
 
-In the seeders php files, to run our an SQL file we run an execution of the mysql prompt. We used this because in some SQL file, there are severals SQL procedures delimited by a DELIMITER tag and this tag works only with MYSQL client. So, **you have to have MSQL on your system PATH**.
+To run the SQL files with laravels seeder, we need to run an instance of mysql. Several of our seeders use `procedures` that only work with a MySQL client. For this to work **you need mysql to work on your terminal**.
 
-And, severals SQL files use the database named "joutes", so you have to create a database named "joutes" or change the reference on all SQL files.
+The SQL files use the name `jouts` for the database. You can either name your database `joutes`or edit the name in all of the SQL files.
