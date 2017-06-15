@@ -9,6 +9,10 @@
 
 [Users](https://github.com/CPNV-ES/Joutes/wiki/Users)
 
+[Routes](https://github.com/CPNV-ES/Joutes/wiki/Routes)
+
+[Middlewares](https://github.com/CPNV-ES/Joutes/wiki/Middlewares)
+
 [API](https://github.com/CPNV-ES/Joutes/wiki/API)
 
 [Gulp](https://github.com/CPNV-ES/Joutes/wiki/Gulp)
