@@ -1,0 +1,17 @@
+# Users
+
+We have 3 different roles for our users
+
+- **No role :** This is all the guest who visit the site, they can access to all public content.
+
+- **Writter :** This role can acces to all public content, but he can modify the time and the score of each game. He also can end a pool.
+
+- **Administrator :** This role can access and modify all he want on the site, create and modify sport, court, tournament, event, etc.
+
+## User creation
+
+For the user creation, we created two custom php artisan commands. On your project folder, you can run `php artisan make:writter username password` or `php artisan make:admin username password` to create your user with the role you want.
+
+## Artisan commands
+
+These two custom commands are in the "app/Console/Commands" folder. You can follow [this link](https://laravel.com/docs/5.4/artisan) to have more details about how to create a custom command.
