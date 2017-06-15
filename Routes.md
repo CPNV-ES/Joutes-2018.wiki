@@ -1,4 +1,3 @@
-# Routes
 
 All the routes we created are on the "app/routes" folder.
 
