@@ -5,7 +5,7 @@ For further detail you can, paste the content of [this file](https://github.com/
 # Dingo
 So we could easily set up an api we've decided to use [dingo api](https://github.com/dingo/api).  
 
-_The Dingo API package is meant to provide you, the developer, with a set of tools to help you easily and quickly build your own API. While the goal of this package is to remain as flexible as possible it still won't cover all situations and solve all problems.
+_The Dingo API package is meant to provide you, the developer, with a set of tools to help you easily and quickly build your own API. While the goal of this package is to remain as flexible as possible it still won't cover all situations and solve all problems._
 
 To be able to use dingo, we had to register it in the `config/app.php` file.  
 ```php
