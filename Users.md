@@ -14,4 +14,4 @@ For the user creation, we created two custom php artisan commands. On your proje
 
 ## Artisan commands
 
-These two custom commands are in the "app/Console/Commands" folder. You can follow [this link](https://laravel.com/docs/5.4/artisan) to have more details about how to create a custom command.
+These two custom commands are in the "app/Console/Commands" folder. You can follow [this link](https://laravel.com/docs/5.3/artisan) to have more details about how to create a custom command.
