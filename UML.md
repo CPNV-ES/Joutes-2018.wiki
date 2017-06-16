@@ -1,1 +1,2 @@
-uml
+In this following UML diagram, we describe how our models interact with each other.
+![Uml diagram](https://github.com/CPNV-ES/Joutes/blob/master/wiki/uml.png)
