@@ -17,4 +17,4 @@ To run a specific seeder file you can run : `$ php artisan db:seed --class=name_
 
 To run the SQL files with laravels seeder, we need to run an instance of mysql. Several of our seeders use `procedures` that only work with a MySQL client. For this to work **you need mysql to work on your terminal**.
 
-The SQL files use the name `jouts` for the database. You can either name your database `joutes`or edit the name in all of the SQL files.
+The SQL files use the name `joutes` for the database. You can either name your database `joutes`or edit the name in all of the SQL files.
