@@ -11,7 +11,7 @@ All of our seed are done using laravels seeding system. You can find all of our 
 
 For each of our sql files, we have a Seeder file. The first one `BadmintonTournamentSeeder.php` will create a complete tournament (contenders, games, etc..). We then have `FootTournamentSeeder.php`, which is a skeleton for a football tournament. You need to execute one of the `FakeResultUntil....php` to have data in the tournament, theses files will set games until a certain time with scores.
 
-To run a specific seeder file you can run : `$ php artisan db:seed --class=name_of_file` e.g : `$ php artisan db:seed --class=FakeResultUntil1440Seeder.php`
+To run a specific seeder file you can run : `$ php artisan db:seed --class=name_of_file` e.g : `$ php artisan db:seed --class=FakeResultUntil1440Seeder`
 
 # Important
 
