@@ -16,7 +16,7 @@ To created users, we've created two custom php artisan commands. In the project 
 
 To promote an user created from a SAML2 login, we created two others custom commands : 
 
-`$ php artisan promote:writer email` et `$ php artisan promote:admin email`
+`$ php artisan promote:writer email` and `$ php artisan promote:admin email`
 
 ## Artisan commands
 
