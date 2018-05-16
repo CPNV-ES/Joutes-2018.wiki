@@ -16,3 +16,5 @@
 [API](https://github.com/CPNV-ES/Joutes/wiki/API)
 
 [Gulp](https://github.com/CPNV-ES/Joutes/wiki/Gulp)
+
+[OFFLINE CONNECTION](https://github.com/CPNV-ES/Joutes/wiki/OFFLINE)
