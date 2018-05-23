@@ -6,7 +6,7 @@ To use your application offline add the follow line into the .env file
 
 OFFLINE = YES
 
-Application creates for you all necessary users in DB.
+Application creates for you all necessary users and roles in DB. You have no more to do !!!
 
 ## Disable Offline connection
 
