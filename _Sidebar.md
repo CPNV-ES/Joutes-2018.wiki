@@ -17,4 +17,6 @@
 
 [Gulp](https://github.com/CPNV-ES/Joutes/wiki/Gulp)
 
+[SAML Connection](https://github.com/CPNV-ES/Joutes/wiki/SAML-Connection)
+
 [OFFLINE Connection](https://github.com/CPNV-ES/Joutes/wiki/OFFLINE-Connection)
