@@ -21,3 +21,10 @@ Put into `composer.json`:
 "minimum-stability": "dev",
 "prefer-stable": true
 ```
+then in your project folder run:
+
+`composer require aacotroneo/laravel-saml2:dev-remove_mcrypt `
+
+and after 
+
+`composer update`
