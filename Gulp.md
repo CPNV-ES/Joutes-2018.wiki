@@ -18,7 +18,10 @@ elixir((mix) => {
             "custom/shiftMatch.js",
             "custom/import.js",
             "custom/close.pool.js",
-    	]);
+            "custom/profileCreateformValidate.js",
+            "custom/profileChangeFormValidate.js",
+            "custom/teamCreate.js"    	
+        ]);
 });
 ```
 If you wich to add another script to it, all you need to do is specifiy it in the gulpfile and place it in the `/resssources/assets/js/custom` folder.
