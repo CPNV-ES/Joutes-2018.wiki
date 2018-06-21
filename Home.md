@@ -2,3 +2,5 @@
 
 # Welcome to the Joutes wiki!
 
+Joutes is an application for managing sports events.
+
