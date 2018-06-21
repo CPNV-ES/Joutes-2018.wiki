@@ -8,4 +8,4 @@ Most organizations already know the identity of users because they are logged in
 SAML is very powerful and flexible, but the specification can be quite a handful. OneLogin’s open-source SAML toolkits can help you integrate SAML in hours, instead of months. We’ve come up with a simple setup that will work for most applications.
 
 
-# How to install
+## How to install
