@@ -13,18 +13,31 @@ SAML is very powerful and flexible, but the specification can be quite a handful
 - Laravel 5.5
 - Système d'authentification (php artisan make:auth & php artisan migrate)
 
-## Install 
 
-Put into `composer.json`:
+## Configuration
+
+Inside the configuration file **sam2_settings.php** the following parameters are to be adapted according to the requirements of the application
+
+- routesPrefix
+- routesMiddleware
+- logoutRoute
+- loginRoute
+- errorRoute
+
+## IDP - Serveur ( P. Hurni )
+
+The saml IDP server must authorize your site, so send the following login text to the SAML server administrator:
 
 ```
-"minimum-stability": "dev",
-"prefer-stable": true
+$metadata['http://laravel_url/routesPrefix/metadata'] = array(
+    'AssertionConsumerService' => 'http://laravel_url/routesPrefix/acs',
+    'SingleLogoutService' => 'http://laravel_url/routesPrefix/sls',
+    'NameIDFormat' => 'urn:oasis:names:tc:SAML:2.0:nameid-format:persistent',
+    'simplesaml.nameidattribute' => 'uid' 
+);
 ```
-then in your project folder run:
 
-`composer require aacotroneo/laravel-saml2:dev-remove_mcrypt `
+## Resources
 
-and after 
-
-`composer update`
+- [Laravel 5 - Saml2 (Origin Github)](https://github.com/aacotroneo/laravel-saml2)
+- [Laravel 5 - Saml2 (CPNV-ES Github)](https://github.com/CPNV-ES/laravel-saml2)
