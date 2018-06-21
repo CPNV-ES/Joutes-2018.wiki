@@ -6,6 +6,6 @@ The second is the **CheckIsWritterOrAdmin**, this is the same middleware as the 
 
 The third is the **CheckIsParticiapant**, it will check if the visitor is autheticated user role is participant. If so, redirect the visitors to the personal personal page, in the other case, he is redirect to the home page.
 
-The last one is the **CheckIsParticipantorAdmin"", it will check if the visitor is authenticated and has the administrator or Participant role. If this is true, he can continue, in the other case, we redirect him to the home page.
+The last one is the **CheckIsParticipantorAdmin**, it will check if the visitor is authenticated and has the administrator or Participant role. If this is true, he can continue, in the other case, we redirect him to the home page.
 
 For more details about middleware, follow [this link](https://laravel.com/docs/5.3/middleware).
