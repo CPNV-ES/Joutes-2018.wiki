@@ -1,12 +1,14 @@
 ## Roles
 
-We have 3 different roles for our users
+We have 4 different roles for our users
 
 - **No role :** This is all the guest who visit the site, they can access to all public content.
 
 - **Writer :** This role can acces to all public content, but he can modify the time and the score of each game. He can  also end a pool.
 
 - **Administrator :** This role can access and modify all he wants on the site, create and modify sport, court, tournament, event, etc.
+
+- **Participant :** This role can access to all public content, but he can modify only your team and he can manage your personal page including your registration
 
 ## User creation
 
