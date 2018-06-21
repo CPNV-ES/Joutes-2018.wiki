@@ -14,7 +14,7 @@ SAML is very powerful and flexible, but the specification can be quite a handful
 - Système d'authentification (php artisan make:auth & php artisan migrate)
 
 
-## Configuration
+## Configuration file
 
 Inside the configuration file **sam2_settings.php** the following parameters are to be adapted according to the requirements of the application
 
@@ -24,7 +24,7 @@ Inside the configuration file **sam2_settings.php** the following parameters are
 - loginRoute
 - errorRoute
 
-## IDP - Serveur ( P. Hurni )
+## IDP Configuration
 
 The saml IDP server must authorize your site, so send the following login text to the SAML server administrator:
 
