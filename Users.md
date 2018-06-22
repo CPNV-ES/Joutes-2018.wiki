@@ -8,7 +8,7 @@ We have 4 different roles for our users
 
 - **Administrator :** This role can access and modify all he wants on the site, create and modify sport, court, tournament, event, etc.
 
-- **Participant :** This role can access to all public content, but he can modify only your team and he can manage your personal page including your registration
+- **Participant :** This role can access to all public content, but he can modify only his own team and he can manage his personal page including his registration
 
 ## User creation
 
