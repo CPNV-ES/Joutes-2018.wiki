@@ -22,4 +22,4 @@ To promote an user created from a SAML2 login, we created two others custom comm
 
 ## Artisan commands
 
-These two custom commands are in the "app/Console/Commands" folder. You can follow [this link](https://laravel.com/docs/5.3/artisan) to have more details about how to create a custom command.
+These four custom commands are in the "app/Console/Commands" folder. You can follow [this link](https://laravel.com/docs/5.3/artisan) to have more details about how to create a custom command.
