@@ -13,6 +13,8 @@ For each of our sql files, we have a Seeder file. The first one `BadmintonTourna
 
 To run a specific seeder file you can run : `$ php artisan db:seed --class=name_of_file` e.g : `$ php artisan db:seed --class=FakeResultUntil1440Seeder`
 
+To have some basics users, including admin and writer, the `joutesBlankUsers.sql` contain thoses data.
+
 # Important
 
 To run the SQL files with laravels seeder, we need to run an instance of mysql. Several of our seeders use `procedures` that only work with a MySQL client. For this to work **you need mysql to work on your terminal**.
