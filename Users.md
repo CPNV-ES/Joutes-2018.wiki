@@ -12,13 +12,7 @@ We have 4 different roles for our users
 
 ## User creation
 
-To created users, we've created two custom php artisan commands. In the project folder, you can run `$ php artisan make:writer firstname lastname email` or `$ php artisan make:admin firstname lastname email` to create your user with the role you want.
-
-## User promotion
-
-To promote an user created from a SAML2 login, we created two others custom commands : 
-
-`$ php artisan promote:writer email` and `$ php artisan promote:admin email`
+To created users, we've created two custom php artisan commands. In the project folder, you can run `$ php artisan make:writer firstname lastname email` or `$ php artisan make:admin firstname lastname email` to create your user with the role you want. For production use, the password is the same than the name.
 
 ## Artisan commands
 
